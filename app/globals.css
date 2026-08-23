@@ -14,3 +14,8 @@ main{display:flex;flex-direction:column}.nav{order:0}.contactStrip{order:1;displ
 @media(max-width:1100px){.contactActions{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){.nav{padding-left:0}.identity{height:70px;width:62px}.siteName{font-size:25px}.contactActions{grid-template-columns:1fr 1fr}}
 @media(max-width:510px){.siteName{display:none}.navRight{margin-left:auto}.social,.contactIcon{width:33px;height:33px}.identity{height:64px;width:57px}.contactActions{grid-template-columns:1fr}}
+
+/* Supplied contact artwork and full-height portrait */
+.nav{min-height:94px}.identity{height:94px;width:84px}.identity img{transform:scale(1.16);object-position:center 18%}.contactIcon img{width:36px;height:36px;object-fit:contain}.social.instagram{background:white;border:1px solid var(--ink)}.social.instagram:hover{background:white}.social.instagram img{width:28px;height:28px;border-radius:7px}.callIcon,.mailIcon{background:white;border-color:var(--ink);overflow:hidden}.contactActions .callCard,.contactActions .mailCard{background:var(--paper);color:var(--ink)}.contactActions .callCard img,.contactActions .mailCard img,.contactActions .instaCard img{width:52px;height:52px;object-fit:contain;border-radius:12px}.contactActions .callCard img{border-radius:50%}.contactActions .instaCard{background:var(--paper);color:var(--ink)}.contactActions .instaCard small{color:inherit}
+@media(max-width:700px){.nav{min-height:80px}.identity{height:80px;width:70px}.contactIcon img{width:31px;height:31px}.social.instagram img{width:25px;height:25px}}
+@media(max-width:510px){.nav{min-height:70px}.identity{height:70px;width:61px}}
