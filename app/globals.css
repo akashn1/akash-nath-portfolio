@@ -25,3 +25,8 @@ main{display:flex;flex-direction:column}.nav{order:0}.contactStrip{order:1;displ
 @media(max-width:1250px){.contactActions{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){.heroButtons{align-items:stretch;flex-direction:column}.heroButtons>a{justify-content:center}.contactActions{grid-template-columns:1fr 1fr}}
 @media(max-width:510px){.contactActions{grid-template-columns:1fr}}
+
+/* Keep hero actions compact and opposite each other */
+.heroButtons .primary,.heroButtons .resumeButton{width:auto;flex:0 0 auto;white-space:nowrap}.resumeButton{min-height:auto;padding:11px 15px}
+@media(max-width:700px){.heroButtons{flex-direction:row;align-items:center;justify-content:space-between;gap:8px}.heroButtons>a{justify-content:initial}.heroButtons .primary{padding:13px 14px;gap:14px}.resumeButton{padding:10px 12px;gap:7px;font-size:10px}.resumeButton img{width:19px;height:19px}.resumeButton span{margin-left:2px}}
+@media(max-width:390px){.heroButtons .primary,.resumeButton{font-size:9px}.resumeButton img{display:none}}
